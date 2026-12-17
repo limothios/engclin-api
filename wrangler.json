@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "engclin-api",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "0fe9f528-2222-4784-9576-f4c3f2c508e6",
+			"database_name": "equipamentos"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
